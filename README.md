@@ -1,1 +1,2 @@
-# Fundamentos-de-Python---IMC
+# Fundamentos-de-Python---IMC\
+Aplicação para cálculo de IMC
